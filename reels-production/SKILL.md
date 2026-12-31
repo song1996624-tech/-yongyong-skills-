@@ -34,3 +34,10 @@ description: 통화 녹음 기반 인스타툰 릴스를 컷 이미지+목소리
 ## 한계
 - hyperframes는 미설치 상태라 HTML 렌더 경로는 미검증이다. 설치 재확인 시 원문·스크립트 검수부터 다시 한다.
 - Remotion 렌더는 CPU에서 느릴 수 있어 짧은 회차(10~35초)부터 시험한다.
+
+## 2026-12-31 툴 연결 업데이트
+- hyperframes: 이후 수용님 승인으로 Claude Code 전역 설치 완료(~/.claude/skills/hyperframes). 위 "설치 보류" 기록은 그 이전 상태다.
+- whisperX: 실제 목소리 자막·컷 타이밍의 기준 타임스탬프 (설치·검증 완료).
+- librosa: BGM 비트 싱크 컷 전환 보조. `~/workspace/custom-skills/librosa-beat-sync/SKILL.md` 참조. 대사 타이밍이 우선하고 비트는 보조다.
+- Blender: 정지 3D 컷·썸네일 전용. 영상 렌더는 CPU 한계로 쓰지 않는다. `~/workspace/custom-skills/blender-3d/SKILL.md` 참조.
+- motion-design: character-rigging v2 규칙이 우선. 원본 스킬 설치는 실행 위험 검사로 보류 중이며 재확인 후 결정한다.
